@@ -1,0 +1,10 @@
+Executable = dummy.sh
+use_x509userproxy = true
+getenv      = True                                                                                            
+Log        = jobs/gof_$(Cluster)_$(ProcId).log
+Output     = jobs/gof_$(Cluster)_$(ProcId).out
+Error      = jobs/gof_$(Cluster)_$(ProcId).error
++JobFlavour = "testmatch"
++AccountingGroup = "group_u_CMST3.all"
+request_memory = 4000
+queue

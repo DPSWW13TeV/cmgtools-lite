@@ -1,0 +1,198 @@
+{
+    "card_path": "datacard.txt",
+    "ops": [
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WV",
+            "new_name": "PS_WV",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WW",
+            "new_name": "PS_WW",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WZ",
+            "new_name": "PS_WZ",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WJets",
+            "new_name": "PS_WJets",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+	        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_tt",
+            "new_name": "PS_tt",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_st",
+            "new_name": "PS_st",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_qcdscales_WJets",
+            "new_name": "QCDscale_WJets",
+            "samples" : "WJets",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_qcdscales_singletop",
+            "new_name": "QCDscale_st",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_qcdscales_tt",
+            "new_name": "QCDscale_tt",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_qcdscales_WW_ACCEPT",
+	    "new_name":"QCDscale_WW_ACCEPT",
+	    "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_qcdscales_WZ_ACCEPT",
+	    "new_name":"QCDscale_WZ_ACCEPT",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_res_2016",
+	    "new_name":"CMS_res_j_2016",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_res_2016APV",
+	    "new_name":"CMS_res_j_2016APV",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	"type": "rename_syst",
+	    "old_name": "CMS_res_2017",
+	    "new_name":"CMS_res_j_2017",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	"type": "rename_syst",
+	    "old_name": "CMS_res_2018",
+	    "new_name":"CMS_res_j_2018",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_eff_mu",
+	    "new_name":"CMS_eff_m",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_eff_el",
+	    "new_name":"CMS_eff_e",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_JER",
+	    "new_name":"CMS_met_JER",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_JES",
+	    "new_name":"CMS_met_JES",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_UnclusteredEn_2016APV",
+	    "new_name":"CMS_scale_met_unclustered_energy_2016APV",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_UnclusteredEn_2016",
+	    "new_name":"CMS_scale_met_unclustered_energy_2016",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_UnclusteredEn_2017",
+	    "new_name":"CMS_scale_met_unclustered_energy_2017",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pmet_UnclusteredEn_2018",
+	    "new_name":"CMS_scale_met_unclustered_energy_2018",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pNettag_eff_2016",
+	    "new_name":"CMS_eff_j_ParticleNet_W_MD_2016",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pNettag_eff_2016APV",
+	    "new_name":"CMS_eff_j_ParticleNet_W_MD_2016APV",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pNettag_eff_2017",
+	    "new_name":"CMS_eff_j_ParticleNet_W_MD_2017",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	{
+	    "type": "rename_syst",
+	    "old_name": "CMS_pNettag_eff_2018",
+	    "new_name":"CMS_eff_j_ParticleNet_W_MD_2018",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	
+	
+    ]
+}

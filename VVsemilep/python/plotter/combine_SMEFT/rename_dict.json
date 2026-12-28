@@ -1,0 +1,49 @@
+{
+    "card_path": "datacard.txt",
+    "ops": [
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WV",
+            "new_name": "PS_WV",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WW",
+            "new_name": "PS_WW",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WZ",
+            "new_name": "PS_WZ",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_PS_WJets",
+            "new_name": "PS_WJets",
+            "samples" : "ALL",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_qcdscales_WJets",
+            "new_name": "QCDscale_WJets",
+            "samples" : "WJets",
+            "bins": "ALL"
+        },
+        {
+            "type": "rename_syst",
+            "old_name": "CMS_qcdscales_singletop",
+            "new_name": "QCDscale_st",
+            "samples" : "ALL",
+            "bins": "ALL"
+        }
+	
+    ]
+}
