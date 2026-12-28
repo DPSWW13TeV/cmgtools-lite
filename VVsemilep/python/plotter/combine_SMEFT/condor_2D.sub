@@ -1,0 +1,10 @@
+Executable = dummy_2D.sh
+use_x509userproxy = true
+getenv      = True                                                                                            
+Log        = jobs/gof_$(Cluster)_$(ProcId)_2D.log
+Output     = jobs/gof_$(Cluster)_$(ProcId)_2D.out
+Error      = jobs/gof_$(Cluster)_$(ProcId)_2D.error
++JobFlavour = "testmatch"
++AccountingGroup = "group_u_CMST3.all"
+request_memory = 4000
+queue
